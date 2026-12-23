@@ -1,0 +1,6 @@
+peran,kondisi,jenis,frame,terdeteksi_%,skor_rata,skor_min,skor_maks,ambang_0.2,ambang_0.25,ambang_0.3,ambang_0.35,ambang_0.4,ambang_0.45,ambang_0.5,ambang_0.55,ambang_0.6
+foto_layar,depan_jelas,salah_terima_%,130,100.0,0.703,0.412,0.738,100.0,100.0,100.0,100.0,100.0,99.2,99.2,99.2,99.2
+foto_layar,jauh,salah_terima_%,413,45.0,0.393,0.027,0.673,42.6,40.0,35.8,30.8,21.8,12.1,7.3,4.8,3.4
+foto_layar,menoleh,salah_terima_%,189,88.4,0.625,0.184,0.725,87.8,87.8,86.8,84.7,82.5,80.4,79.9,75.7,67.7
+foto_layar,redup_backlight,salah_terima_%,281,69.0,0.62,0.215,0.749,69.0,68.3,68.0,66.9,64.8,59.8,50.5,47.7,46.3
+foto_layar,tertutup_separuh,salah_terima_%,115,100.0,0.522,0.433,0.727,100.0,100.0,100.0,100.0,100.0,98.3,58.3,12.2,12.2

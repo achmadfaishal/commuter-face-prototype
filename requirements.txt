@@ -1,0 +1,6 @@
+numpy
+opencv-python
+ultralytics      # YOLO26x (AGPL-3.0), needs a CUDA GPU for zona_gerbang.py
+insightface      # SCRFD + ArcFace (buffalo_l: non-commercial research only)
+onnxruntime
+mediapipe        # liveness challenges

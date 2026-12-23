@@ -1,0 +1,5 @@
+peran,kondisi,jenis,frame,terdeteksi_%,skor_rata,skor_min,skor_maks,ambang_0.2,ambang_0.25,ambang_0.3,ambang_0.35,ambang_0.4,ambang_0.45,ambang_0.5,ambang_0.55,ambang_0.6
+orang_lain,depan_jelas,salah_terima_%,104,100.0,0.272,0.236,0.327,100.0,95.2,5.8,0.0,0.0,0.0,0.0,0.0,0.0
+orang_lain,menoleh,salah_terima_%,90,100.0,0.274,0.203,0.328,100.0,82.2,20.0,0.0,0.0,0.0,0.0,0.0,0.0
+orang_lain,redup_backlight,salah_terima_%,111,100.0,0.326,0.272,0.364,100.0,100.0,91.0,7.2,0.0,0.0,0.0,0.0,0.0
+orang_lain,tertutup_separuh,salah_terima_%,199,100.0,0.184,0.083,0.323,45.7,17.6,0.5,0.0,0.0,0.0,0.0,0.0,0.0

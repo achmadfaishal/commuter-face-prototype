@@ -1,0 +1,11 @@
+peran,hasil,alasan,detik,tantangan
+asli,lulus,-,9.4,kedip+toleh_kiri
+asli,lulus,-,6.23,toleh_kanan+toleh_kiri
+foto_layar_diam,gagal,wajah_hilang,3.28,toleh_kiri+toleh_kanan
+foto_layar_diam,gagal,wajah_hilang,2.65,toleh_kiri+kedip
+foto_layar_diam,gagal,waktu_habis_kedip,6.07,kedip+toleh_kiri
+foto_layar_diam,gagal,waktu_habis_toleh_kiri,6.08,toleh_kiri+toleh_kanan
+foto_layar_gerak,gagal,waktu_habis_toleh_kiri,6.05,toleh_kiri+kedip
+foto_layar_gerak,gagal,waktu_habis_toleh_kanan,6.07,toleh_kanan+toleh_kiri
+video_ulang,lulus,-,4.22,toleh_kanan+toleh_kiri
+video_ulang,lulus,-,8.86,toleh_kiri+toleh_kanan

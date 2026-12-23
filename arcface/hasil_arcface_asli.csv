@@ -1,0 +1,6 @@
+peran,kondisi,jenis,frame,terdeteksi_%,skor_rata,skor_min,skor_maks,ambang_0.2,ambang_0.25,ambang_0.3,ambang_0.35,ambang_0.4,ambang_0.45,ambang_0.5,ambang_0.55,ambang_0.6
+asli,depan_jelas,salah_tolak_%,136,100.0,0.904,0.865,0.933,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+asli,jauh,salah_tolak_%,182,100.0,0.635,0.151,0.853,1.1,1.6,2.2,2.2,2.2,3.3,4.4,4.9,13.2
+asli,menoleh,salah_tolak_%,162,100.0,0.715,0.376,0.858,0.0,0.0,0.0,0.0,0.6,1.9,5.6,7.4,11.1
+asli,redup_backlight,salah_tolak_%,191,92.7,0.716,0.283,0.855,7.3,7.3,8.4,8.9,9.9,9.9,11.0,12.0,25.7
+asli,tertutup_separuh,salah_tolak_%,211,100.0,0.6,0.317,0.874,0.0,0.0,0.0,0.9,1.9,3.3,12.8,38.4,63.0
