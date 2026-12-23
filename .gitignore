@@ -1,0 +1,13 @@
+# Biometric data and large files: never commit
+database_wajah.npz
+*.npz
+*.pt
+*.onnx
+*.task
+# Photos / videos of faces
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.avi
+__pycache__/
